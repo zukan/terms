@@ -41,7 +41,7 @@ Depending on the feature and settings, our servers send information to the AI se
 ## Other external services
 
 - Google Cloud: running our servers and storing data (processed mainly in Japan)
-- Google Firebase: SMS sign-in for zukan accounts
+- Google Firebase: SMS sign-in for zukan accounts (shared by the services that use zukan accounts, such as AI Coloring, Uo Mikke and FishDays)
 - Apple App Store: distribution of the AI Coloring app
 - Google Forms: AI Coloring account deletion requests (the account ID is filled in in advance)
 - The AI Coloring Android version and iOS versions earlier than 3.0 may use Google Play Services and Google Analytics (Firebase). They may also send the account ID to DiceBear (api.dicebear.com) to fetch avatars.

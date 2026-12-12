@@ -41,7 +41,7 @@
 ## その他の外部サービス
 
 - Google Cloud：当社のサーバーの運用とデータの保存（主に日本で処理します）
-- Google Firebase：zukan アカウントの SMS ログイン
+- Google Firebase：zukan アカウントの SMS ログイン（AIぬりえ、魚みっけ、FishDays など、zukan アカウントでログインするサービスで共通です）
 - Apple App Store：AIぬりえのアプリの配信
 - Google Forms：AIぬりえのアカウントの削除の申請（アカウント ID があらかじめ入力されます）
 - AIぬりえの Android 版と、iOS の 3.0 より前の版では、Google Play Services と Google Analytics（Firebase）を使うことがあります。アバターを取得するために、DiceBear（api.dicebear.com）へアカウント ID を送ることもあります。
