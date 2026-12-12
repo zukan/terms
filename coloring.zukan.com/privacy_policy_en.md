@@ -1,5 +1,5 @@
 Established: March 6, 2025  
-Last revised: December 8, 2026
+Last revised: December 12, 2026
 
 zukan.com, Inc. ("we") provides AI Coloring (the "Service"). This policy explains the information we collect and use. Words and pictures used to make coloring pages or videos may be sent through our servers to AI services operated by other companies.
 
@@ -39,11 +39,11 @@ For generating coloring page descriptions, there are also processing paths using
 
 Our servers include processing that stores content linked to an account. Words and pictures sent to AI services may themselves contain personal information. Please help your child avoid typing or drawing names, addresses, faces or other personal details.
 
-To match a word to a picture, the app sends the word to our matching service at ai.zukan.com. Matching requests do not include an account-authentication header; this does not establish that the words are anonymous. A configuration can send a word to Microsoft Azure OpenAI Service when no cached match is available, and the word may be logged or stored. When built-in picture words are matched before the AI creation consent screen, transmission to our server and conditional transmission to the AI service can also occur. Android and older versions do not necessarily provide the same in-app consent procedure.
+To match a word to a picture, the app sends the word to our matching service at ai.zukan.com. Matching requests do not include an account-authentication header; this does not establish that the words are anonymous. A configuration can send a word to Microsoft Azure OpenAI Service when no cached match is available, and the word may be logged or stored. When built-in picture words are matched before the AI creation consent screen, transmission to our server, and transmission to the AI service when no cached match exists, can also occur. The Android version and iOS versions earlier than 3.0 do not have this in-app consent procedure.
 
 ## 3. Consent and withdrawal
 
-Where the app requests consent for AI features, read the explanation on that screen and make your choice. You can withdraw your consent at any time from "Withdraw consent" on the Account screen. After you withdraw, the app does not use AI to start new coloring pages or videos until you consent again. Creation requested before you withdrew may continue to be processed on our servers after you withdraw and may be completed. Your consent is stored on this device. The same screens and procedure are not guaranteed across all versions and features. Staff-operated event iPads do not use this in-app procedure.
+Where the app requests consent for AI features, read the explanation on that screen and make your choice. You can withdraw your consent at any time from "Withdraw consent" on the Account screen. After you withdraw, the app does not use AI to start new coloring pages or videos until you consent again. Creation requested before you withdrew may continue to be processed on our servers after you withdraw and may be completed. Your consent is stored on this device. The Android version and iOS versions earlier than 3.0 have neither this in-app consent screen nor the option to withdraw consent (Section 2). Staff-operated event iPads do not use this in-app procedure. On those iPads, consent may instead be obtained separately, for example through posted notices at the venue.
 
 A simple question intended for grown-ups does not guarantee verification of age or parental identity. Withdrawing consent does not automatically retrieve or erase information already sent. Contact the office below about deletion.
 
@@ -68,11 +68,11 @@ Our policy is to select and supervise processors as appropriate to the informati
 
 We use services such as Apple App Store, Google Firebase for zukan account SMS sign-in, and Google Forms for account deletion requests. Browser sign-in pages and forms also have their providers' data practices.
 
-Android versions, and iOS versions earlier than 3.0, may use Google Play Services, Google Analytics and third-party error collection. Information may include device and OS details, usage times and IP addresses. Older versions also have a path that requests an avatar from DiceBear (api.dicebear.com) using an account ID. Use of these external services and avatar handling differ between app versions. Our servers and browser pages may also keep records.
+Android versions, and iOS versions earlier than 3.0, may use Google Play Services, Google Analytics and third-party error collection. Information may include device and OS details, usage times and IP addresses. Older versions also have a path that requests an avatar from DiceBear (api.dicebear.com) using an account ID. Use of these external services and avatar handling differ between app versions. Records may also remain on our servers and in your browser.
 
 ## 7. Children
 
-Children should use the Service with a parent or guardian. Except in the following two cases, the app asks for a parent or guardian's consent before AI is used to make coloring pages or videos. Words for built-in pictures may be matched before consent (Section 2). Event venue iPads operated by staff do not use this consent procedure (Section 3). Note that the Android version and older versions do not necessarily provide the same in-app consent procedure (Sections 2 and 3). An app age rating does not change the shared account service's registration conditions or establish verified parental identity. Please supervise children to avoid entering or drawing personal information. Contact the office below about children's information or deletion requests.
+Children should use the Service with a parent or guardian. In iOS version 3.0 and later, except in the following two cases, the app asks for a parent or guardian's consent before AI is used to make coloring pages or videos. Words for built-in pictures may be matched before consent (Section 2). Event venue iPads operated by staff do not use this consent procedure (Section 3). The Android version and iOS versions earlier than 3.0 do not have this in-app consent procedure (Section 2). An app age rating does not change the shared account service's registration conditions or establish verified parental identity. Please supervise children to avoid entering or drawing personal information. Contact the office below about children's information or deletion requests.
 
 ## 8. Storage and account deletion
 
