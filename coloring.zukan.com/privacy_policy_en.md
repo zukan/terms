@@ -11,6 +11,7 @@ Depending on the features you use, we collect and store:
 - Words you type, words for pictures you select, and words describing a Type Diagnosis result
 - Your selected age group, language and region settings
 - Generated coloring pages, pictures submitted for videos, and generated videos
+- At an event venue iPad operated by staff, the pose you select and the positions of body joints read on the device from the camera image (the joint position values are sent to our server; camera images and photos are not sent)
 - Video credits and account history, including free event participation credits
 - Service usage and processing records
 
@@ -26,22 +27,23 @@ Available AI features may send the following through our servers:
 - The selected age group, converted to a representative age, and language and region settings
 - Generated pictures for automatic checking
 - A picture used for a video and a description of its movement
+- A description used to make an event venue coloring page, which may include a description of the posture that our server writes from the selected pose and the body joint positions, sent to the AI that makes the line art
 
-We do not send your name, phone number or account ID to the AI companies.
+We do not send your name or phone number to the AI companies. We do not send the account ID itself either, but when making a video, we may attach a separate identifier derived from your account ID and other values to the request so that the same processing is not repeated. Matched against our records, this identifier shows which account made the request. For personal information contained in the words or pictures themselves, see the paragraph later in this section.
 
 There are processing paths using the OpenAI API and Microsoft Azure OpenAI Service for descriptions, image generation or editing, generated-image checks, and matching words to pictures. The path depends on the feature and server configuration. Some paths use Microsoft's service rather than OpenAI's own API.
 
 For videos, the source picture is sent to Gemini on Google Cloud Vertex AI to generate a movement description. The same picture is also sent to Veo through a gateway to generate the video. We may store the submitted picture and generated video on our servers linked to the account. For an event work, an already stored colored picture may be retrieved. This explanation does not promise that every app version or library work supports video creation.
 
-There are also processing paths using Anthropic's Claude API through our inference service. If the processing or handling changes, we will update this policy or the information in the relevant screen.
+For generating coloring page descriptions, there are also processing paths using Anthropic's Claude API through our inference service. In these paths we send the words you entered, the representative age converted from the age group, and language and region settings, and we do not send pictures. If the processing or handling changes, we will update this policy or the information in the relevant screen.
 
 Our servers include processing that stores content linked to an account. Words and pictures sent to AI services may themselves contain personal information. Please help your child avoid typing or drawing names, addresses, faces or other personal details.
 
-To match a word to a picture, the app sends the word to our matching service at ai.zukan.com. Matching requests do not include an account-authentication header; this does not establish that the words are anonymous. The configured path can send a word to Microsoft Azure OpenAI Service when no cached match is available, and the word may be logged or stored. When built-in picture words are matched before the AI creation consent screen, transmission to our server and conditional transmission to the AI service can also occur. Android and older versions do not necessarily provide the same in-app consent procedure.
+To match a word to a picture, the app sends the word to our matching service at ai.zukan.com. Matching requests do not include an account-authentication header; this does not establish that the words are anonymous. A configuration can send a word to Microsoft Azure OpenAI Service when no cached match is available, and the word may be logged or stored. When built-in picture words are matched before the AI creation consent screen, transmission to our server and conditional transmission to the AI service can also occur. Android and older versions do not necessarily provide the same in-app consent procedure.
 
 ## 3. Consent and withdrawal
 
-Where the app requests consent for AI features, read the explanation on that screen and make your choice. You can withdraw your consent at any time from "Withdraw consent" on the Account screen. After you withdraw, the app does not use AI to make coloring pages or videos until you consent again. Your consent is stored on this device. The same screens and procedure are not guaranteed across all versions and features. Staff-operated event iPads do not use this in-app procedure.
+Where the app requests consent for AI features, read the explanation on that screen and make your choice. You can withdraw your consent at any time from "Withdraw consent" on the Account screen. After you withdraw, the app does not use AI to start new coloring pages or videos until you consent again. Creation requested before you withdrew may continue to be processed on our servers after you withdraw and may be completed. Your consent is stored on this device. The same screens and procedure are not guaranteed across all versions and features. Staff-operated event iPads do not use this in-app procedure.
 
 A simple question intended for grown-ups does not guarantee verification of age or parental identity. Withdrawing consent does not automatically retrieve or erase information already sent. Contact the office below about deletion.
 
@@ -70,7 +72,7 @@ Android versions, and iOS versions earlier than 3.0, may use Google Play Service
 
 ## 7. Children
 
-Children should use the Service with a parent or guardian. Before information is sent to an AI service, the app asks for a parent or guardian's consent. An app age rating does not change the shared account service's registration conditions or establish verified parental identity. Please supervise children to avoid entering or drawing personal information. Contact the office below about children's information or deletion requests.
+Children should use the Service with a parent or guardian. Except in the following two cases, the app asks for a parent or guardian's consent before AI is used to make coloring pages or videos. Words for built-in pictures may be matched before consent (Section 2). Event venue iPads operated by staff do not use this consent procedure (Section 3). Note that the Android version and older versions do not necessarily provide the same in-app consent procedure (Sections 2 and 3). An app age rating does not change the shared account service's registration conditions or establish verified parental identity. Please supervise children to avoid entering or drawing personal information. Contact the office below about children's information or deletion requests.
 
 ## 8. Storage and account deletion
 
