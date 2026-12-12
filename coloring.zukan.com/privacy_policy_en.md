@@ -29,9 +29,9 @@ Coloring pages and videos are made with AI services provided by other companies.
 - When making a coloring page at an event venue: a posture description that our server writes from the chosen pose and body joint positions
 - When finding a built-in picture that matches a word: the word (sent to an AI service only when our matching service has no result)
 
-We do not send the name or phone number registered to your account to AI services. We do not send the account ID itself either. However, when making a video, we may attach a separate identifier derived from your account ID and other values so that the same request is not processed twice. The identifier alone does not reveal the account, but matched against our records, it shows which account made the request.
+We do not send the name or phone number registered to your account to AI services. We do not send the account ID itself to AI services either. However, when making a video, we may attach a separate identifier derived from your account ID and other values so that the same request is not processed twice. The identifier alone does not reveal the account, but matched against our records, it shows which account made the request.
 
-The AI service providers we use, the countries where they process data, and how each provider says it handles data are listed in [AI services and other external services](https://zukan.github.io/terms/coloring.zukan.com/service_providers_en.md).
+The companies that provide the AI services we use, the countries where they process data, and how each provider says it handles data are listed in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md).
 
 Words and pictures themselves may contain personal information such as a name, an address or a face. Please stay with your child so they do not write or draw such information.
 
@@ -45,7 +45,7 @@ The Android version and iOS versions earlier than 3.0 have neither this in-app c
 
 For the purposes above, we use outside businesses such as AI service providers and server operators. When we entrust them with handling information, we choose them according to the information they handle and supervise them as needed. How each provider handles information is governed by its own terms and public materials.
 
-These businesses may process information in several countries, including the United States. Because they process it in facilities in several countries, we cannot identify every country in advance. The processing countries for each provider that we know of are in [AI services and other external services](https://zukan.github.io/terms/coloring.zukan.com/service_providers_en.md), and the personal information protection systems of each country are in the [Personal Information Protection Commission's materials on foreign systems](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) (in Japanese). For details about processing countries, please contact us at the address in Section 10. When we provide personal data to a third party in a foreign country, we obtain consent and provide information as required by law.
+These businesses may process information in several countries, including the United States. Because they process it in facilities in several countries, we cannot identify every country in advance. The processing countries for each provider that we know of are in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md), and the personal information protection systems of each country are in the [Personal Information Protection Commission's materials on foreign systems](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) (in Japanese). For details about processing countries, please contact us at the address in Section 10. When we provide personal data to a third party in a foreign country, we obtain consent and provide information as required by law.
 
 We may also provide information where the law permits.
 
@@ -61,7 +61,7 @@ Pictures saved on your device or shared to other apps are not deleted by actions
 
 ## 7. Logs and cookies
 
-Our servers keep records of requests and processing. These records may include words you type. Words sent to match built-in pictures may be recorded without being linked to an account, but depending on the words, they may identify a person. The Android version and iOS versions earlier than 3.0 may send information such as device, OS, time of use and IP address to outside services for usage analysis and error reporting, and the account ID for fetching avatars. These services are listed on the list page. We may use technical cookies, for example to route connections. Login pages and forms opened in a browser may use their own site's cookies.
+Our servers keep records of requests and processing. These records may include words you type. Words sent to match built-in pictures may be recorded without being linked to an account, but depending on the words, they may identify a person. The Android version and iOS versions earlier than 3.0 may send information such as device, OS, time of use and IP address to outside services for usage analysis, and the account ID for fetching avatars. These services are listed in the same list. We may use technical cookies, for example to route connections. Login pages and forms opened in a browser may use their own site's cookies.
 
 ## 8. Security
 
@@ -82,6 +82,6 @@ Contact: info@zukan.com
 
 ## 11. Changes to this policy and the list
 
-When we change how we handle information, we update this policy. A changed policy applies from when it is published on this page, and we update the revision date at the top. If we change AI service or other service providers, we update the list page and show its update date at the top. Where the law requires a separate notice or consent, we will also follow that procedure.
+When we change how we handle information, we update this policy. A changed policy applies from when it is published on this page, and we update the revision date at the top. If we change AI service or other service providers, we update our list of outside businesses and show its update date at the top. Where the law requires a separate notice or consent, we will also follow that procedure.
 
 This policy is written in Japanese, and the English version is a translation for reference. If the two differ, the Japanese version prevails.
