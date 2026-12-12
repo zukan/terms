@@ -1,124 +1,87 @@
 Established: March 6, 2025  
 Last revised: December 12, 2026
 
-zukan.com, Inc. ("we") provides AI Coloring (the "Service"). This policy explains the information we collect and use. Words and pictures used to make coloring pages or videos may be sent through our servers to AI services operated by other companies.
+Zukan.com, Inc. ("we") explains below the information we collect and use in "AI Coloring" (the "Service").
 
-## 1. Information and purposes
+## 1. Information we collect and why
 
-Depending on the features you use, we collect and store:
+Depending on the features you use, we collect and store the following information.
 
-- Account information such as your account ID and display name when you sign in
-- Words you type, words for pictures you select, and words describing a Type Diagnosis result
-- Your selected age group, language and region settings
-- Generated coloring pages, pictures submitted for videos, and generated videos
-- At an event venue iPad operated by staff, the pose you select and the positions of body joints read on the device from the camera image (the joint position values are sent to our server; camera images and photos are not sent)
-- Video credits and account history, including free event participation credits
-- Service usage and processing records
+- If you sign in, account information such as your account ID and display name
+- Words you type, words of pictures you choose, and words that represent your type-quiz result
+- The age group you choose, and your language and region settings
+- Coloring pages you create, pictures you send to make a video, and generated videos
+- On an event venue iPad operated by staff, the pose you choose and body joint positions read on the device from the camera image (the joint positions are sent to our server, but camera images and photos are not)
+- Your account's video count and usage records
+- Records of how the Service is used and processed
 
-We use this information to create and display coloring pages and videos, run automatic content checks, answer inquiries, respond to misuse, and improve the Service. Analysis for improvement may use information processed so that it does not identify individuals. This does not guarantee a particular legal anonymization standard or describe an AI provider's training settings.
+We use this information to create and show coloring pages and videos, to check content automatically, to answer inquiries, to deal with misuse, and to improve the Service.
 
-For a zukan account, you enter a phone number and SMS code on a browser sign-in page. The phone number is not an input for making a coloring page. The account service has separate conditions for registration and use.
+Signing in to a zukan account uses your phone number and a code sent by SMS. Your phone number is not used for making coloring pages. The zukan account terms also apply to signing in.
 
-## 2. Information sent to AI services
+## 2. Use of AI services
 
-Available AI features may send the following through our servers:
+Coloring pages and videos are made with AI services provided by other companies. Depending on the feature and settings, our servers send the following information to AI services.
 
-- Words for a coloring page and a longer picture description generated from them
-- The selected age group, converted to a representative age, and language and region settings
-- Generated pictures for automatic checking
-- A picture used for a video and a description of its movement
-- A description used to make an event venue coloring page, which may include a description of the posture that our server writes from the selected pose and the body joint positions, sent to the AI that makes the line art
+- When making a coloring page: words, a picture description that AI writes from those words, a representative age for the chosen age group (for example, 3), and your language and region settings
+- When checking a generated picture: the generated picture
+- When making a video: the source picture and a description of the movement
+- When making a coloring page at an event venue: a posture description that our server writes from the chosen pose and body joint positions
+- When finding a built-in picture that matches a word: the word (sent to an AI service only when our matching service has no result)
 
-We do not send your name or phone number to the AI companies. We do not send the account ID itself either, but when making a video, we may attach a separate identifier derived from your account ID and other values to the request so that the same processing is not repeated. Matched against our records, this identifier shows which account made the request. For personal information contained in the words or pictures themselves, see the paragraph later in this section.
+We do not send the name or phone number registered to your account to AI services. We do not send the account ID itself either. However, when making a video, we may attach a separate identifier derived from your account ID and other values so that the same request is not processed twice. The identifier alone does not reveal the account, but matched against our records, it shows which account made the request.
 
-There are processing paths using the OpenAI API and Microsoft Azure OpenAI Service for descriptions, image generation or editing, generated-image checks, and matching words to pictures. The path depends on the feature and server configuration. Some paths use Microsoft's service rather than OpenAI's own API.
+The AI service providers we use, the countries where they process data, and how each provider says it handles data are listed in [AI services and other external services](https://zukan.github.io/terms/coloring.zukan.com/service_providers_en.md).
 
-For videos, the source picture is sent to Gemini on Google Cloud Vertex AI to generate a movement description. The same picture is also sent to Veo through a gateway to generate the video. We may store the submitted picture and generated video on our servers linked to the account. For an event work, an already stored colored picture may be retrieved. This explanation does not promise that every app version or library work supports video creation.
-
-For generating coloring page descriptions, there are also processing paths using Anthropic's Claude API through our inference service. In these paths we send the words you entered, the representative age converted from the age group, and language and region settings, and we do not send pictures. If the processing or handling changes, we will update this policy or the information in the relevant screen.
-
-Our servers include processing that stores content linked to an account. Words and pictures sent to AI services may themselves contain personal information. Please help your child avoid typing or drawing names, addresses, faces or other personal details.
-
-To match a word to a picture, the app sends the word to our matching service at ai.zukan.com. Matching requests do not include an account-authentication header; this does not establish that the words are anonymous. A configuration can send a word to Microsoft Azure OpenAI Service when no cached match is available, and the word may be logged or stored. When built-in picture words are matched before the AI creation consent screen, transmission to our server, and transmission to the AI service when no cached match exists, can also occur. The Android version and iOS versions earlier than 3.0 do not have this in-app consent procedure.
+Words and pictures themselves may contain personal information such as a name, an address or a face. Please stay with your child so they do not write or draw such information.
 
 ## 3. Consent and withdrawal
 
-Where the app requests consent for AI features, read the explanation on that screen and make your choice. You can withdraw your consent at any time from "Withdraw consent" on the Account screen. After you withdraw, the app does not use AI to start new coloring pages or videos until you consent again. Creation requested before you withdrew may continue to be processed on our servers after you withdraw and may be completed. Your consent is stored on this device. The Android version and iOS versions earlier than 3.0 have neither this in-app consent screen nor the option to withdraw consent (Section 2). Staff-operated event iPads do not use this in-app procedure. On those iPads, consent may instead be obtained separately, for example through posted notices at the venue.
+In iOS version 3.0 and later, the app shows a simple question for an adult to answer and then asks for a parent or guardian's consent before AI is used to make coloring pages or videos. However, words for built-in pictures may be matched before consent, and if our matching service has no result, the word is sent to an AI service even before consent. Consent is stored on this device and can be withdrawn at any time with "Withdraw consent" on the account screen. After withdrawal, no new coloring pages or videos are made with AI until you consent again. Words for built-in pictures may still be matched after withdrawal. Creation requested before withdrawal may still be completed. Withdrawal does not automatically delete information that has already been sent.
 
-A simple question intended for grown-ups does not guarantee verification of age or parental identity. Withdrawing consent does not automatically retrieve or erase information already sent. Contact the office below about deletion.
+The Android version and iOS versions earlier than 3.0 have neither this in-app consent screen nor the option to withdraw consent. Event venue iPads operated by staff do not use this procedure either. On those iPads, consent may instead be obtained at the venue, for example through posted notices.
 
-## 4. AI providers and where processing happens
+## 4. Outsourcing and transfer abroad
 
-The following summarizes providers' published standard practices, checked on October 20, 2026. Features and legal exceptions differ; this policy does not guarantee that every submission is excluded from storage, training or human review.
+For the purposes above, we use outside businesses such as AI service providers and server operators. When we entrust them with handling information, we choose them according to the information they handle and supervise them as needed. How each provider handles information is governed by its own terms and public materials.
 
-- **OpenAI API:** inputs and outputs are not used for model training or improvement unless the customer explicitly permits sharing. Abuse-monitoring logs normally last up to 30 days, with legal and safety exceptions. API features may store other application data. Image and file inputs undergo safety checks; suspected child sexual abuse material may be retained for human review. This image-retention exception can apply even under special retention controls. [Provider documentation](https://developers.openai.com/api/docs/guides/your-data)
-- **Microsoft Azure OpenAI Service:** inputs and outputs are not provided to OpenAI. They are not used for foundation-model training or product and service improvement without permission or instruction. Suspected misuse may be reviewed automatically or by authorized people. Processing location depends on deployment type. Global deployments may process where the model is offered; DataZone deployments may process within the specified data zone. [Provider documentation](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy)
-- **Google Cloud Vertex AI:** customer data is not used to train or fine-tune models without prior permission or instruction. Inputs may be logged for abuse monitoring; zero retention has feature-specific conditions and settings. [Provider documentation](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance)
-- **Anthropic API:** commercial API data is not used for training by default, with feedback and permission exceptions. Ordinary input/output retention is within 30 days, with longer retention possible for policy violations, safety, legal, feature or contractual reasons. This does not claim special retention terms for our account. [Training documentation](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) and [retention documentation](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)
+These businesses may process information in several countries, including the United States. Because they process it in facilities in several countries, we cannot identify every country in advance. The processing countries for each provider that we know of are in [AI services and other external services](https://zukan.github.io/terms/coloring.zukan.com/service_providers_en.md), and the personal information protection systems of each country are in the [Personal Information Protection Commission's materials on foreign systems](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) (in Japanese). For details about processing countries, please contact us at the address in Section 10. When we provide personal data to a third party in a foreign country, we obtain consent and provide information as required by law.
 
-These services may process information in several countries, including the United States. Because the providers process in facilities in several countries, we cannot identify every country in advance. A service brand is not necessarily the legal entity that contracts with us. Contact the office below for details about processing destinations. The [Japanese Personal Information Protection Commission's foreign-system resources](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) provide reference information.
+We may also provide information where the law permits.
 
-## 5. Third-party provision and outsourcing
+## 5. Children
 
-We use external services, including AI and server operators, for the purposes above. Our policy is to obtain consent and provide information where required by applicable law for third-party or overseas transfers of personal data. Provision may also occur where permitted by law, such as a legal requirement. This policy does not determine that every AI operation is legally an outsourcing arrangement.
+Children should use the Service together with a parent or guardian. Neither the app's age rating nor the question shown before consent (Section 3) verifies age or that the person is a parent or guardian. For inquiries about your child's information or requests to delete it, please contact us at the address in Section 10.
 
-Our policy is to select and supervise processors as appropriate to the information involved. The AI providers' public practices are linked above. We do not guarantee that we have individually agreed identical terms to this policy with every provider, or that providers can never use data for another purpose.
+## 6. Retention and deletion
 
-## 6. Other external services and older versions
+Words, coloring pages, pictures sent to make videos, videos and usage records are stored on our servers, linked to the account. How long they are kept depends on the kind of information and on operational settings, and there is no single deadline that applies to all of them. You can request account deletion from "Delete account" on the account screen, using a form in your browser. After receiving a request, we review it and carry out the deletion. What is deleted and when deletion is completed depend on the kind of information.
 
-We use services such as Apple App Store, Google Firebase for zukan account SMS sign-in, and Google Forms for account deletion requests. Browser sign-in pages and forms also have their providers' data practices.
+Pictures saved on your device or shared to other apps are not deleted by actions on our servers. Matching words and logs that are not linked to an account, and data kept by AI service providers, may not be deletable for each user.
 
-Android versions, and iOS versions earlier than 3.0, may use Google Play Services, Google Analytics and third-party error collection. Information may include device and OS details, usage times and IP addresses. Older versions also have a path that requests an avatar from DiceBear (api.dicebear.com) using an account ID. Use of these external services and avatar handling differ between app versions. Records may also remain on our servers and in your browser.
+## 7. Logs and cookies
 
-## 7. Children
+Our servers keep records of requests and processing. These records may include words you type. Words sent to match built-in pictures may be recorded without being linked to an account, but depending on the words, they may identify a person. The Android version and iOS versions earlier than 3.0 may send information such as device, OS, time of use and IP address to outside services for usage analysis and error reporting, and the account ID for fetching avatars. These services are listed on the list page. We may use technical cookies, for example to route connections. Login pages and forms opened in a browser may use their own site's cookies.
 
-Children should use the Service with a parent or guardian. In iOS version 3.0 and later, except in the following two cases, the app asks for a parent or guardian's consent before AI is used to make coloring pages or videos. Words for built-in pictures may be matched before consent (Section 2). Event venue iPads operated by staff do not use this consent procedure (Section 3). The Android version and iOS versions earlier than 3.0 do not have this in-app consent procedure (Section 2). An app age rating does not change the shared account service's registration conditions or establish verified parental identity. Please supervise children to avoid entering or drawing personal information. Contact the office below about children's information or deletion requests.
+## 8. Security
 
-## 8. Storage and account deletion
+We strive to prevent leakage and loss of information through measures such as encrypted communication, account authentication and checks that keep others from getting your pictures and videos.
 
-Words, coloring pages, pictures submitted for videos, videos and usage history may remain on our servers. An account deletion request or account closure does not necessarily delete all of these automatically. We do not promise a uniform deletion scope or completion time.
+## 9. Content made by AI
 
-There is a mechanism for requesting account deletion through a Google Form opened in the browser from an Account-screen item such as Request Account Deletion. Your account ID is prefilled, and Google Forms collects your submitted answers. You may also contact the office below about deletion.
+Even with automatic checks and the providers' safety filters, inappropriate or inaccurate content may be made. If you find such content, please tell us at info@zukan.com.
 
-Receipt of a deletion request does not mean that the account or related content has been deleted.
+## 10. Requests and inquiries
 
-Pictures saved to your device and data shared to other apps are not deleted solely by operations on our servers. Unlinked matching words, logs and data retained by AI providers may not be individually retrievable and deletable per user.
+For requests to disclose, correct, add to, delete or stop using your personal information, and for inquiries about the Service, please contact info@zukan.com. We will respond without delay in accordance with the law after confirming your identity. We will tell you how to confirm your identity depending on the request. If we cannot meet a request, we will tell you so and why.
 
-This policy does not specify a confirmed common deletion deadline for all server content. Processing logs may contain words. Log retention depends on operational settings and law; we do not guarantee that all logs disappear after 30 days. See section 4 for AI providers' published standard retention practices.
-
-## 9. Logs and cookies
-
-Our servers may record requests and processing, including entered words. Section 6 describes differences in third-party services between app versions.
-
-Servers may set technical cookies for purposes such as connection routing. Browser sign-in pages and forms may use their own cookies. Restricting cookies through device or browser settings may make some features unavailable.
-
-## 10. Security
-
-Our security objective is to prevent leakage or loss of personal information. We cannot guarantee absolute security for internet transmission or electronic storage.
-
-We use encrypted communication (HTTPS) and account authentication, and we check that only the owner can retrieve pictures and videos.
-
-## 11. External sites
-
-Please also read the privacy policy of any external site opened from the Service.
-
-## 12. AI-generated content
-
-Even where automatic checks or provider safety filters are used, inappropriate, inaccurate or unexpected content may be generated. Not every problem can be prevented. Please report problems to info@zukan.com.
-
-## 13. Information requests and company details
-
-For requests for disclosure, correction, addition, deletion, stopping use or other handling of your personal information, and for service inquiries, contact info@zukan.com. After confirming your identity, we will respond without delay in accordance with applicable law. If we cannot grant a request, we will explain that and the reason. We will explain any identity-confirmation information needed for your particular request.
-
-Operator: zukan.com, Inc.  
-Location: 8F US Building, 1-6-15 Hirakawacho, Chiyoda-ku, Tokyo 102-0093, Japan  
+Business name: Zukan.com, Inc.  
+Address: US Building 8F, 1-6-15 Hirakawacho, Chiyoda-ku, Tokyo 102-0093, Japan  
 Representative: Junichiro Yamade, Representative Director  
 Contact: info@zukan.com
 
-## 14. Changes
+## 11. Changes to this policy and the list
 
-An updated policy applies when it is published on this page. The date established and the date last revised are shown at the top of this page.
+When we change how we handle information, we update this policy. A changed policy applies from when it is published on this page, and we update the revision date at the top. If we change AI service or other service providers, we update the list page and show its update date at the top. Where the law requires a separate notice or consent, we will also follow that procedure.
 
-Publication alone does not replace any separate notice, consent or other procedure required for a change.
-
-This policy is written in Japanese, and the English text is a translation for reference. If the two differ, the Japanese text prevails.
+This policy is written in Japanese, and the English version is a translation for reference. If the two differ, the Japanese version prevails.
