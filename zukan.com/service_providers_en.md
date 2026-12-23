@@ -1,4 +1,4 @@
-# Zukan.com, Inc.: List of outside businesses
+# zukan.com, Inc.: List of outside businesses
 
 Updated: December 12, 2026
 

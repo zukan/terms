@@ -1,7 +1,7 @@
 Established: March 6, 2025  
 Last revised: December 12, 2026
 
-Zukan.com, Inc. ("we") explains below the information we collect and use in "AI Coloring" (the "Service").
+zukan.com, Inc. ("we") explains below the information we collect and use in "AI Coloring" (the "Service").
 
 ## 1. Information we collect and why
 
@@ -75,7 +75,7 @@ Even with automatic checks and the providers' safety filters, inappropriate or i
 
 For requests to disclose, correct, add to, delete or stop using your personal information, and for inquiries about the Service, please contact info@zukan.com. We will respond without delay in accordance with the law after confirming your identity. We will tell you how to confirm your identity depending on the request. If we cannot meet a request, we will tell you so and why.
 
-Business name: Zukan.com, Inc.  
+Business name: zukan.com, Inc.  
 Address: US Building 8F, 1-6-15 Hirakawacho, Chiyoda-ku, Tokyo 102-0093, Japan  
 Representative: Junichiro Yamade, Representative Director  
 Contact: info@zukan.com
