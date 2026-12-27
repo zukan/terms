@@ -56,7 +56,7 @@ Children should use the Service together with a parent or guardian. Neither the 
 
 ### Notice of a change to Section 5
 
-Section 5 (Children) will change to the following on January 10, 2027 (Japan time). Regardless of Section 11, the current Section 5 above applies until then.
+Section 5 (Children) will change to the following on December 28, 2026 (Japan time). Regardless of Section 11, the current Section 5 above applies until then.
 
 **Section 5 after the change (Children)**
 
