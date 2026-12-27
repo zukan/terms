@@ -1,5 +1,5 @@
 Established: March 6, 2025  
-Last revised: December 27, 2026
+Last revised: December 28, 2026
 
 zukan.com, Inc. ("we") explains below the information we collect and use in "AI Coloring" (the "Service").
 
@@ -51,14 +51,6 @@ These businesses may process information in several countries, including the Uni
 We may also provide information where the law permits.
 
 ## 5. Children
-
-Children should use the Service together with a parent or guardian. Neither the app's age rating nor the question shown before consent (Section 3) verifies age or that the person is a parent or guardian. For inquiries about your child's information or requests to delete it, please contact us at the address in Section 10.
-
-### Notice of a change to Section 5
-
-Section 5 (Children) will change to the following on December 28, 2026 (Japan time). Regardless of Section 11, the current Section 5 above applies until then.
-
-**Section 5 after the change (Children)**
 
 Children aged 4 and older can use the Service. Before a child under 18 starts, a parent or guardian must check what is sent to AI services (Section 2) and give consent. After that, the child can use the Service on their own. Paid purchases for a child must be made by a parent or guardian.
 

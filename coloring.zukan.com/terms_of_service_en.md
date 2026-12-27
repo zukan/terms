@@ -23,18 +23,7 @@ These terms of service (herein referred to as "the Agreement") constitute a comp
    - Violation of the Agreement by the registrant
    - Any other circumstances in which we deem Subscriber registration to be inappropriate.
 
-## Article 4 (Target Users and Guardian Responsibility)
-
-1. The Service is designed for users 4 years of age and older.
-2. Children under the age of 13 must use the Service under the supervision of a parent or guardian.
-3. Parents or guardians are responsible for ensuring that children under their supervision comply with the provisions stipulated in this Agreement.
-4. Parents or guardians shall bear ultimate responsibility for the use of the Service by children under their supervision.
-
-### Notice of a change to Article 4
-
-Article 4 will change to the following on December 28, 2026 (Japan time). Regardless of Article 16, the current Article 4 above applies until then.
-
-**Article 4 (Target Users and Parental Consent) after the change**
+## Article 4 (Target Users and Parental Consent)
 
 1. The Service is designed for users 4 years of age and older.
 2. Before a child under the age of 18 uses the Service, a parent or guardian must first check what is sent to AI services in Section 2 of the [Privacy Policy](https://zukan.github.io/terms/coloring.zukan.com/privacy_policy_en.md) and give consent. After that, the child can use the Service on their own.
@@ -167,4 +156,5 @@ Subscribers are prohibited from engaging in the following activities in connecti
 1. The interpretation and enforcement of the Agreement shall be governed by Japanese law.
 2. In the event of a dispute arising from the Service, the Tokyo District Court shall have exclusive jurisdiction.
 
-Established on March 6, 2025
+Established on March 6, 2025  
+Revised on December 28, 2026 (Article 4)
