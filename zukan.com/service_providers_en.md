@@ -1,42 +1,59 @@
 # zukan.com, Inc.: List of outside businesses
 
-Updated: December 12, 2026
+Updated: December 27, 2026
 
-This is a list of the outside businesses that our services use to handle information. Our services' privacy policies refer to it. For each business, it shows which services use it and for what, and for AI services, it also shows the countries where they process information and how each company says it handles data. The Japanese version of this list prevails if the two differ.
+This is a list of the outside businesses that our services use to handle information. Our services' privacy policies refer to it. For each business, it shows which services use it and for what, and for AI services, it also shows where each company has its head office and how it says it handles data. The Japanese version of this list prevails if the two differ.
 
-The company names listed here may differ from the legal entities we contract with. The summaries of how each company handles data are our summaries of each company's public materials (checked October 20, 2026), and those materials also describe exceptions. The businesses listed here may process information in several countries, including the United States, and we cannot identify every country in advance.
+The company names listed here may differ from the official names of the companies we contract with.
 
 ## AI services
 
-Depending on the feature and settings, our servers send information to the AI services of the following companies. Not every company receives the same information.
+Our servers are in Japan. Depending on the feature and settings, we send information to the AI services of some of the following companies. Not every company receives the same information.
+
+Information may be processed in the United States or other countries. The countries depend on each company's services, settings and subcontractors, so we cannot identify and list all of them here. For each company's latest information on subcontractors and their countries, how long data is kept and security measures, see the links.
 
 ### OpenAI
 
 - Services and uses:
-  - AI Coloring: writing coloring page descriptions, generating and editing line art (AI-written picture descriptions, event venue posture descriptions and pictures to be edited are sent), and checking generated pictures
-- Countries where data is processed: the United States and other countries
-- Data handling the company describes: inputs and outputs are not used to train models unless we permit sharing. Abuse monitoring logs are usually kept for up to 30 days and may be kept longer for legal or safety reasons. Images sent are checked for safety, and images suspected of child sexual abuse may be kept for human review. ([public materials](https://developers.openai.com/api/docs/guides/your-data))
-
-### Microsoft
-
-- Services and uses:
-  - AI Coloring: writing coloring page descriptions, generating and editing line art (AI-written picture descriptions, event venue posture descriptions and pictures to be edited are sent), checking generated pictures, and matching words to built-in pictures
-- Countries where data is processed: the United States and other countries. The processing region depends on the deployment type.
-- Data handling the company describes: Microsoft does not pass inputs and outputs to OpenAI and does not use them to train foundation models or improve products without our permission. Content suspected of abuse may be reviewed by automated systems or by authorized Microsoft staff. ([public materials](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy))
+  - AI Coloring:
+    - checking words for problems and writing coloring page descriptions (words, a representative age for the chosen age group and language and region settings are sent; the finished description is also sent to be checked)
+    - generating and editing line art (AI-written picture descriptions, descriptions of the subject, character and posture at event venues, and the pictures used as the basis or reference for editing are sent)
+    - checking generated pictures (the generated pictures are sent)
+    - matching words to built-in pictures (the word is sent only when our own system finds no match)
+    - making built-in pictures (instructions containing the word and style samples or reference pictures that we prepared are sent)
+    - writing instructions for how the picture should move in the video (the source picture for the video is sent, including any coloring on it)
+- Head office: the United States
+- Data handling: OpenAI says it encrypts data to protect it and does not use it to train AI unless we permit sharing. It says it may keep records for a certain period to check for misuse and keeps images suspected of showing child sexual abuse so that a person can review them.
+- Latest information: [data handling and retention](https://developers.openai.com/api/docs/guides/your-data), [security measures](https://openai.com/enterprise-privacy/), [subcontractors and their countries](https://openai.com/policies/sub-processor-list/)
 
 ### Google
 
 - Services and uses:
-  - AI Coloring: writing video movement descriptions and making videos
-- Countries where data is processed: the United States and other countries
-- Data handling the company describes: data is not used to train or tune models without prior permission. Inputs may be logged for abuse monitoring, and settings that avoid logging have conditions that depend on the feature. ([public materials](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance))
+  - AI Coloring: making videos (the source picture, including any coloring on it, and the movement instructions are sent)
+- Head office: the United States
+- Data handling: Google says it encrypts data to protect it and does not use it to train AI without our permission or instruction. It says it may keep records to check for misuse.
+- Latest information: [data handling and retention](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance), [security measures](https://docs.cloud.google.com/docs/security/overview/whitepaper), [subcontractors and their countries](https://cloud.google.com/terms/subprocessors)
 
 ### Anthropic
 
-- Services and uses:
-  - AI Coloring: writing coloring page descriptions (only words, the age number and language and region settings are sent; pictures are not)
-- Countries where data is processed: the United States and other countries
-- Data handling the company describes: for the commercial API, inputs and outputs are not used for training by default. Inputs and outputs are usually deleted within 30 days and may be kept longer for reasons such as usage policy violations or legal requirements. ([training](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data))
+- Services and possible uses:
+  - AI Coloring: we may use Anthropic to check words for problems and to write coloring page descriptions. If we do, we send only words, the finished description, a representative age for the chosen age group and language and region settings. We do not send pictures.
+- Head office: the United States
+- Data handling: Anthropic says it encrypts data to protect it and does not use it to train AI by default. It usually deletes what we send and the AI's answers after a certain period but may keep them longer for reasons such as legal requirements or its usage rules.
+- Latest information: [training](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data), [security measures](https://www.anthropic.com/legal/data-processing-addendum), [subcontractors and their countries](https://trust.anthropic.com/subprocessors/)
+
+## Privacy rules in the United States
+
+The United States has no single federal law that broadly covers how personal information is handled. It has laws for areas such as healthcare and finance, and states such as California have their own laws. A law called COPPA also protects personal information collected online from children under 13. Japan's Personal Information Protection Commission publishes its research (in Japanese) on the rules in [the United States](https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/) and in [other countries and regions](https://www.ppc.go.jp/enforcement/infoprovision/laws/).
+
+## AI services used in the past
+
+AI Coloring no longer uses the AI services of the following company.
+
+### Microsoft
+
+- What we sent: words, AI-written picture descriptions, generated pictures, and the instructions and reference pictures used to make built-in pictures
+- When we stopped: we had stopped all use by December 22, 2026.
 
 ## Other external services
 
@@ -46,4 +63,4 @@ Depending on the feature and settings, our servers send information to the AI se
 - Google Forms: AI Coloring account deletion requests (the account ID is filled in in advance)
 - The AI Coloring Android version and iOS versions earlier than 3.0 may use Google Play Services and Google Analytics (Firebase). They may also send the account ID to DiceBear (api.dicebear.com) to fetch avatars.
 
-These businesses may also process information abroad, including in the United States. Login pages and forms opened in a browser are also subject to that service's privacy policy.
+These businesses may process information in Japan, the United States and other countries. Login pages and forms opened in a browser are also subject to that service's privacy policy.

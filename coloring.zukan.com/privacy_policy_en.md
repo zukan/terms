@@ -1,5 +1,5 @@
 Established: March 6, 2025  
-Last revised: December 12, 2026
+Last revised: December 27, 2026
 
 zukan.com, Inc. ("we") explains below the information we collect and use in "AI Coloring" (the "Service").
 
@@ -23,21 +23,22 @@ Signing in to a zukan account uses your phone number and a code sent by SMS. You
 
 Coloring pages and videos are made with AI services provided by other companies. Depending on the feature and settings, our servers send the following information to AI services.
 
-- When making a coloring page: words, a picture description that AI writes from those words, a representative age for the chosen age group (for example, 3), and your language and region settings
+- When making a coloring page: words, a picture description that AI writes from those words, a representative age for the chosen age group, and your language and region settings
 - When checking a generated picture: the generated picture
-- When making a video: the source picture and a description of the movement
-- When making a coloring page at an event venue: a posture description that our server writes from the chosen pose and body joint positions
+- When making a video: the source picture (including any coloring on it) and a description of the movement that AI writes from that picture
+- When making a coloring page at an event venue: descriptions of the subject and character, a description of the pose that our server writes, and the pictures used as the basis or reference for editing
 - When finding a built-in picture that matches a word: the word (sent to an AI service only when our matching service has no result)
+- When making a new built-in picture: instructions containing the word and style samples or reference pictures that we prepared
 
-We do not send the name or phone number registered to your account to AI services. We do not send the account ID itself to AI services either. However, when making a video, we may attach a separate identifier derived from your account ID and other values so that the same request is not processed twice. The identifier alone does not reveal the account, but matched against our records, it shows which account made the request.
+We do not send the name or phone number registered to your account to AI services. We do not send the account ID itself to AI services either. However, when making a video, we may attach a code, derived from your account ID and other values, that identifies the request so that it is not processed twice. The code alone does not reveal the account, but matched against our records, it shows which account made the request.
 
-The companies that provide the AI services we use, the countries where they process data, and how each provider says it handles data are listed in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md).
+The companies that provide the AI services we use and how each of them says it handles data are listed in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md).
 
-Words and pictures themselves may contain personal information such as a name, an address or a face. Please stay with your child so they do not write or draw such information.
+Words and pictures themselves may contain personal information such as a name, an address or a face. If they do, that information may also be sent to AI services. You can make coloring pages and videos without including a name or an address.
 
 ## 3. Consent and withdrawal
 
-In iOS version 3.0 and later, the app shows a simple question for an adult to answer and then asks for a parent or guardian's consent before AI is used to make coloring pages or videos. However, words for built-in pictures may be matched before consent, and if our matching service has no result, the word is sent to an AI service even before consent. Consent is stored on this device and can be withdrawn at any time with "Withdraw consent" on the account screen. After withdrawal, no new coloring pages or videos are made with AI until you consent again. Words for built-in pictures may still be matched after withdrawal. Creation requested before withdrawal may still be completed. Withdrawal does not automatically delete information that has already been sent.
+In iOS version 3.0 and later, the app shows a simple question for an adult to answer and then asks for a parent or guardian's consent before AI is used to make coloring pages or videos. However, words for built-in pictures may be matched before consent, and if our matching service has no result, the word is sent to an AI service even before consent. Consent is stored on this device and can be withdrawn at any time with "Withdraw consent" on the account screen. After withdrawal, we do not make newly requested coloring pages or videos until you consent again. Words for built-in pictures may still be matched after withdrawal. Both before consent and after withdrawal, we may use AI to make a sample picture when there is none for the matched word. Creation requested before withdrawal may still be completed. Withdrawal does not automatically delete information that has already been sent.
 
 The Android version and iOS versions earlier than 3.0 have neither this in-app consent screen nor the option to withdraw consent. Event venue iPads operated by staff do not use this procedure either. On those iPads, consent may instead be obtained at the venue, for example through posted notices.
 
@@ -45,13 +46,23 @@ The Android version and iOS versions earlier than 3.0 have neither this in-app c
 
 For the purposes above, we use outside businesses such as AI service providers and server operators. When we entrust them with handling information, we choose them according to the information they handle and supervise them as needed. How each provider handles information is governed by its own terms and public materials.
 
-These businesses may process information in several countries, including the United States. Because they process it in facilities in several countries, we cannot identify every country in advance. The processing countries for each provider that we know of are in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md), and the personal information protection systems of each country are in the [Personal Information Protection Commission's materials on foreign systems](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) (in Japanese). For details about processing countries, please contact us at the address in Section 10. When we provide personal data to a third party in a foreign country, we obtain consent and provide information as required by law.
+These businesses may process information in several countries, including the United States. Because they process it in facilities in several countries, we cannot identify every country in advance. For the subcontractors and countries that the AI companies publish, see the links in [our list of outside businesses](https://zukan.github.io/terms/zukan.com/service_providers_en.md). Information on the personal information protection systems of each country is in the [Personal Information Protection Commission's materials on foreign systems](https://www.ppc.go.jp/personalinfo/legal/kaiseihogohou/#gaikoku) (in Japanese). For details about processing countries, please contact us at the address in Section 10. When we provide personal data to a third party in a foreign country, we obtain consent and provide information as required by law.
 
 We may also provide information where the law permits.
 
 ## 5. Children
 
 Children should use the Service together with a parent or guardian. Neither the app's age rating nor the question shown before consent (Section 3) verifies age or that the person is a parent or guardian. For inquiries about your child's information or requests to delete it, please contact us at the address in Section 10.
+
+### Notice of a change to Section 5
+
+Section 5 (Children) will change to the following on January 10, 2027 (Japan time). Regardless of Section 11, the current Section 5 above applies until then.
+
+**Section 5 after the change (Children)**
+
+Children aged 4 and older can use the Service. Before a child under 18 starts, a parent or guardian must check what is sent to AI services (Section 2) and give consent. After that, the child can use the Service on their own. Paid purchases for a child must be made by a parent or guardian.
+
+Neither the app's age rating nor the question shown before consent (Section 3) verifies age or that the person is a parent or guardian. For inquiries about your child's information or requests to delete it, please contact us at the address in Section 10.
 
 ## 6. Retention and deletion
 
