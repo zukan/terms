@@ -32,7 +32,7 @@ These terms of service (herein referred to as "the Agreement") constitute a comp
 
 ### Notice of a change to Article 4
 
-Article 4 will change to the following on January 10, 2027 (Japan time). Regardless of Article 16, the current Article 4 above applies until then.
+Article 4 will change to the following on December 28, 2026 (Japan time). Regardless of Article 16, the current Article 4 above applies until then.
 
 **Article 4 (Target Users and Parental Consent) after the change**
 
